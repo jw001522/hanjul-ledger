@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% set title = "지출 수정" %}
+{% block content %}
+<section class="panel edit-panel">
+  <h1>지출 기록 수정</h1>
+  <form class="fields" method="post">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="revision" value="{{ row.revision }}">
+    <label>사용 내역<input name="description" required value="{{ row.description }}" maxlength="100"></label>
+    <label>금액 (원)<input name="amount" type="number" min="1" max="100000000" required value="{{ row.amount }}"></label>
+    <label>기록 날짜<input name="date" type="date" required value="{{ row.date }}"></label>
+    <label>분류<select name="category">{% for category in categories %}<option {% if category == row.category %}selected{% endif %}>{{ category }}</option>{% endfor %}</select></label>
+    <label><input type="checkbox" name="remember"> 수정한 분류를 기억하고 학습에 반영</label>
+    <div><button class="primary" name="action" value="save">수정 저장</button> <a class="secondary" href="{{ url_for('records', month=row.date[:7]) }}">내역으로</a></div>
+  </form>
+  <form method="post" class="fields separate">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="revision" value="{{ row.revision }}">
+    <label><input type="checkbox" name="confirm_delete" required> 이 지출을 삭제합니다.</label>
+    <button class="secondary" name="action" value="delete">기록 삭제</button>
+  </form>
+</section>
+{% endblock %}

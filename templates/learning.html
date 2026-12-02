@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% set title = "AI 학습노트" %}
+{% block content %}
+<div class="heading-row"><div><h1>AI 학습노트</h1><p>분류 모델의 시험 결과와 기억한 분류를 확인해요.</p></div></div>
+<div class="learning-grid">
+  <section class="panel">
+    <h2>분류 모델 시험 결과</h2>
+    <div class="metric-row"><span>학습 / 시험 문장</span><strong>{{ metrics.train_count }}개 / {{ metrics.test_count }}개</strong></div>
+    <div class="metric-row"><span>시험 정답</span><strong>{{ metrics.test_count - metrics.errors|length }} / {{ metrics.test_count }}개</strong></div>
+    <p class="disclaimer">합성 문장으로 시험한 나이브 베이즈 모델의 결과예요. ChromaDB는 비슷한 사례를 따로 찾아 보여줘요.</p>
+    <details><summary>틀린 시험 문장</summary>{% for example in metrics.errors %}<p>{{ example.text }} · 정답 {{ example.expected }} · 예측 {{ example.predicted }}</p>{% endfor %}</details>
+  </section>
+  <section class="panel">
+    <h2>내가 확인한 분류</h2>
+    {% for example in feedback %}<div class="feedback-item"><span>{{ example.text }}</span><span class="category-tag">{{ example.category }}</span></div>
+    {% else %}<p class="side-tip">지출 입력이나 수정 화면에서 학습 반영을 선택하면 여기에 보여요.</p>{% endfor %}
+  </section>
+</div>
+{% endblock %}

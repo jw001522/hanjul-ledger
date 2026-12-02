@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5fb">
+  <title>{{ title|default('한줄가계부') }}{% if title is defined %} · 한줄가계부{% endif %}</title>
+  <script src="{{ url_for('static', filename='theme.js') }}"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='live.js') }}" defer></script>
+</head>
+<body class="{{ 'chat-page' if request.endpoint == 'chat' else '' }}">
+{% if session.get('auth_version') and request.endpoint != 'login' %}
+<aside class="sidebar">
+  <a class="brand" href="{{ url_for('dashboard') }}"><span class="brand-mark" aria-hidden="true">₩</span><span>한줄가계부</span></a>
+  <nav aria-label="가계부 메뉴">
+    {% for endpoint, icon, label, short in [('dashboard','▦','한눈에 보기','홈'),('chat','▤','채팅으로 기록','채팅'),('records','≡','지출 내역','내역'),('learning','✦','AI 학습노트','학습'),('connection','⚙','기기 연결·백업','설정')] %}
+      <a href="{{ url_for(endpoint) }}" aria-label="{{ label }}"{% if request.endpoint == endpoint %} aria-current="page"{% endif %}>
+        <span class="nav-icon" aria-hidden="true">{{ icon }}</span><span class="nav-long" aria-hidden="true">{{ label }}</span><span class="nav-short" aria-hidden="true">{{ short }}</span>
+      </a>
+    {% endfor %}
+  </nav>
+  <div class="sidebar-note">
+    <form method="post" action="{{ url_for('logout') }}">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button class="sidebar-button">로그아웃</button>
+    </form>
+  </div>
+</aside>
+<div class="workspace">
+  <header class="topbar">
+    <a class="brand mobile-brand" href="{{ url_for('dashboard') }}"><span class="brand-mark" aria-hidden="true">₩</span>한줄가계부</a>
+    <span class="breadcrumb">{{ title|default('한눈에 보기') }}</span>
+    <div class="topbar-actions">
+      <details class="theme-picker" data-theme-picker hidden>
+        <summary class="theme-toggle"><span class="theme-swatch theme-current" aria-hidden="true"></span>테마</summary>
+        <fieldset class="theme-options">
+          <legend class="theme-legend">화면 색상</legend>
+          {% for value, label in [('pink', '분홍색'), ('yellow', '노란색'), ('green', '초록색'), ('blue', '파란색'), ('purple', '보라색'), ('black', '검은색')] %}
+          <label class="theme-option"><span class="theme-swatch theme-{{ value }}" aria-hidden="true"></span>{{ label }}<input type="radio" name="ui-theme" value="{{ value }}"></label>
+          {% endfor %}
+        </fieldset>
+      </details>
+      <form method="post" action="{{ url_for('demo_mode') }}">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <button class="demo-toggle">{{ '예시 모드 종료' if demo else '예시로 둘러보기' }}</button>
+      </form>
+    </div>
+  </header>
+  {% if demo %}<div class="demo-banner">예시 모드 · 가상 지출을 보고 있어요.</div>{% endif %}
+{% else %}
+<div class="login-shell">
+{% endif %}
+  <main id="content">
+    {% if request.endpoint != 'chat' %}
+    {% for kind, message in get_flashed_messages(with_categories=true) %}
+      <p class="notice {{ 'notice-error' if kind == 'error' else '' }}" role="status">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
+</body>
+</html>

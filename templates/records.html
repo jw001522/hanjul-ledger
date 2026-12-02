@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% set title = "지출 내역" %}
+{% block content %}
+<div class="heading-row"><div><h1>차곡차곡, 나의 소비.</h1><p>월별 지출을 찾아보고 틀린 내역을 고칠 수 있어요.</p></div><a class="secondary" href="{{ url_for('csv_export', month=month, q=term, category=category) }}">CSV 내려받기 ↓</a></div>
+<form method="get" class="filters">
+  <input type="month" name="month" value="{{ month }}" aria-label="조회할 월">
+  <input type="search" name="q" value="{{ term }}" placeholder="사용 내역 검색" aria-label="사용 내역 검색">
+  <select name="category" aria-label="분류 필터"><option value="">전체 분류</option>{% for option in categories %}<option {% if option == category %}selected{% endif %}>{{ option }}</option>{% endfor %}</select>
+  <button class="primary">조회</button>
+</form>
+<div id="live-content">{% include "_records.html" %}</div>
+{% endblock %}

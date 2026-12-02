@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% set title = "채팅으로 기록" %}
+{% macro review_card(card, multiple) %}
+  {% set record, prediction = card.record, card.prediction %}
+  {% set suffix = '-' ~ record.id if multiple else '' %}
+  <section class="result-card" aria-label="{{ record.description }} 분류 제안">
+    <div class="result-top"><div><small>{{ '기억한 나의 분류' if prediction.remembered else 'AI의 분류 제안' }} · {{ record.date }}</small><div class="result-amount">{{ record.amount|won }}</div><strong>{{ record.description }}</strong></div>
+    <span class="category-tag" style="--category:{{ colors[prediction.category] }}"><i class="category-dot"></i>{{ prediction.category }}</span></div>
+    {% if prediction.review %}<p class="pending-note">분류가 애매해요. 항목을 확인하거나 바꿔 주세요.</p>{% endif %}
+    <details class="example-list" {% if not multiple %}open{% endif %}>
+      <summary>비슷한 지출 사례{% if multiple and card.examples %} {{ card.examples|length }}건{% endif %}</summary>
+      {% if card.examples %}
+        <ul>{% for example in card.examples %}<li><span>{{ example.text }} <small>{{ example.source }}</small></span><span class="category-tag" style="--category:{{ colors[example.category] }}"><i class="category-dot"></i>{{ example.category }}</span></li>{% endfor %}</ul>
+      {% else %}<p>충분히 비슷한 사례를 찾지 못했어요.</p>{% endif %}
+    </details>
+    <label for="category{{ suffix }}">저장할 분류</label>
+    <select name="category{{ suffix }}" id="category{{ suffix }}">{% for category in categories %}<option {% if category == prediction.category %}selected{% endif %}>{{ category }}</option>{% endfor %}</select>
+    <label class="checkline"><input type="checkbox" name="remember{{ suffix }}">이 설명의 분류를 기억하고 학습에 반영하기</label>
+    {% if multiple %}
+    <label class="checkline select-expense"><input type="checkbox" name="selected" value="{{ record.id }}">이 지출 저장</label>
+    {% else %}
+    <div class="result-actions"><button class="primary">이대로 기록</button><a class="secondary" data-chat-cancel href="{{ url_for('chat') }}">취소</a></div>
+    {% endif %}
+  </section>
+{% endmacro %}
+{% block content %}
+<div class="heading-row chat-heading">
+  <div><h1>채팅으로 기록</h1><p>쓴 곳과 금액을 보내면 지출마다 분류를 추천해요.</p></div>
+  <a class="secondary" href="{{ url_for('dashboard') }}">지출 요약 보기 →</a>
+</div>
+<section class="panel chat-shell" data-chat>
+  <div class="chat-top">
+    <span class="assistant-icon" aria-hidden="true">✦</span>
+    <div><strong>한줄 도우미</strong><small>지출 분류와 비슷한 사례를 찾아줘요.</small></div>
+  </div>
+  <div class="chat-messages" data-chat-scroll role="log" aria-label="가계부 대화" aria-live="polite">
+    <div class="message assistant-message"><span class="message-avatar" aria-hidden="true">✦</span>
+      <div class="bubble">오늘 어디에 돈을 썼나요?<br>여러 건이면 ‘버스 1,550원, 커피 4,500원’처럼 한 번에 적어 주세요.</div>
+    </div>
+    <div data-chat-history></div>
+    <div data-chat-turn>
+      {% if text %}<div class="message user-message" data-user-message><div class="bubble user">{{ text }}</div></div>{% endif %}
+      {% for kind, message in messages %}
+      <div class="message assistant-message" data-chat-status><span class="message-avatar" aria-hidden="true">✦</span><div class="bubble {{ 'message-error' if kind == 'error' else 'message-confirmation' }}">{{ message }}</div></div>
+      {% endfor %}
+      {% if issues %}
+      <div class="message assistant-message"><span class="message-avatar" aria-hidden="true">✦</span>
+        <div class="bubble message-error"><strong>{{ issues|length }}건은 확인이 필요해요.</strong>
+          <ul class="chat-issues">{% for fragment, error in issues %}<li><strong>{{ fragment }}</strong><br>{{ error }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+      {% endif %}
+      {% if cards %}
+      {% set multiple = cards|length > 1 %}
+      <div class="message assistant-message"><span class="message-avatar" aria-hidden="true">✦</span>
+        <form class="chat-review" method="post" action="{{ url_for('save_expenses' if multiple else 'save_expense') }}" data-chat-save {% if multiple %}data-chat-batch{% endif %}>
+          <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="proposal" value="{{ token }}">
+          {% if multiple %}<div class="bubble batch-intro"><strong>{{ cards|length }}건의 지출을 찾았어요.</strong><br>분류를 확인하고, 저장할 지출만 체크해 주세요.</div>{% endif %}
+          {% if multiple %}<div class="batch-cards">{% endif %}
+          {% for card in cards %}{{ review_card(card, multiple) }}{% endfor %}
+          {% if multiple %}</div>{% endif %}
+          {% if multiple %}
+          <div class="result-actions batch-actions"><button class="primary" data-save-selected>선택한 지출 저장</button><a class="secondary" data-chat-cancel href="{{ url_for('chat') }}">취소</a></div>
+          {% endif %}
+        </form>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+  <form method="post" class="chat-compose" data-chat-compose>
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <div class="chat-examples" aria-label="입력 예시">{% for example in examples_to_try %}<button type="button" data-fill="{{ example }}">{{ example }}</button>{% endfor %}</div>
+    <div class="input-row"><textarea name="text" aria-label="지출 내용과 금액" aria-describedby="chat-input-help" placeholder="예: 버스 1,550원, 커피 4,500원" rows="2" maxlength="{{ text_limit }}" required>{{ text if not cards else '' }}</textarea><button class="send-btn" aria-label="AI 분류하기">보내기 <span aria-hidden="true">↑</span></button></div>
+    <p class="chat-input-help" id="chat-input-help">쉼표나 줄바꿈으로 최대 {{ expense_limit }}건까지 보낼 수 있어요.</p>
+    <details class="compose-foot"><summary>날짜·기기 설정</summary><div><label>기록 날짜 <input name="date" type="date" value="{{ today }}" required></label><label>입력 기기 <input name="device" value="{{ device }}" placeholder="예: 휴대폰" maxlength="40"></label></div></details>
+    <p class="chat-error" data-chat-error hidden role="alert"></p>
+  </form>
+</section>
+{% endblock %}

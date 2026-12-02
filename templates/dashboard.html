@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% set title = "한눈에 보기" %}
+{% block content %}
+<div class="heading-row">
+  <div><h1>한눈에 보는 지출</h1><p>항목별 지출과 월별 흐름을 확인해요.</p></div>
+  <form class="heading-actions" method="get">
+    <input type="month" name="month" value="{{ month }}" aria-label="조회할 월">
+    <button class="secondary">조회</button><a class="primary" href="{{ url_for('chat') }}"><span aria-hidden="true">＋</span> 지출 기록</a>
+  </form>
+</div>
+<div id="live-content">{% include "_dashboard.html" %}</div>
+<details class="panel compact">
+  <summary>{{ month_label }} 예산 설정</summary>
+  <form method="post" action="{{ url_for('set_budget') }}" class="inline-form">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="month" value="{{ month }}">
+    <label>월 예산 (원) <input name="amount" type="number" min="0" max="100000000" value="{{ budget }}" required></label>
+    <button class="primary">예산 저장</button>
+  </form>
+</details>
+{% endblock %}

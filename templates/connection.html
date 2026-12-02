@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% set title = "기기 연결·백업" %}
+{% block content %}
+<div class="heading-row"><div><h1>내 기기에서, 같은 가계부.</h1><p>서버 PC의 SQLite에 지출과 예산을 함께 저장해요.</p></div></div>
+<div class="learning-grid">
+  <section class="panel">
+    <h2>휴대폰 연결</h2>
+    {% if connect_url %}<p><a class="secondary" href="{{ connect_url }}">{{ connect_url }}</a></p>{% else %}<p>서버 PC에서 start_tunnel.bat을 실행하고 창에 표시된 주소를 열어 주세요.</p>{% endif %}
+    <p class="side-tip">서버 PC와 연결 도구를 켜 둔 상태에서 같은 주소와 가계부 암호를 사용해요.</p>
+    <form action="{{ url_for('demo_mode') }}" method="post" class="inline-form"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="secondary">{{ '예시 모드 종료' if demo else '예시로 둘러보기' }}</button></form>
+    <form action="{{ url_for('logout') }}" method="post" class="inline-form"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="secondary">로그아웃</button></form>
+  </section>
+  <section class="panel">
+    <h2>기록 백업</h2>
+    <p><a class="secondary" href="{{ url_for('backup') }}">전체 기록 JSON 내려받기</a></p>
+    <form action="{{ url_for('import_backup') }}" method="post" enctype="multipart/form-data" class="fields">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>이전 백업 파일<input type="file" name="backup" accept=".json,application/json" required></label>
+      <label><input type="checkbox" name="confirm_import" required> 백업을 현재 가계부에 합칩니다.</label>
+      <button class="primary">백업 병합</button>
+    </form>
+  </section>
+</div>
+{% endblock %}

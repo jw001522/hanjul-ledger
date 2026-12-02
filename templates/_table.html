@@ -1,0 +1,13 @@
+{% if rows %}
+<div class="table-wrap"><table class="table">
+  <thead><tr><th>날짜</th><th>사용 내역</th><th>분류</th><th>금액</th><th>입력 기기</th>{% if editable %}<th>편집</th>{% endif %}</tr></thead>
+  <tbody>{% for row in rows %}
+    <tr><td class="date">{{ row.date }}</td><td class="desc">{{ row.description }}</td>
+    <td><span class="category-tag" style="--category:{{ colors[row.category] }}"><i class="category-dot"></i>{{ row.category }}</span></td>
+    <td class="amount">{{ row.amount|won }}</td><td>{{ row.device }}</td>
+    {% if editable %}<td><a class="edit-btn" href="{{ url_for('edit', identifier=row.id) }}">수정</a></td>{% endif %}</tr>
+  {% endfor %}</tbody>
+</table></div>
+{% else %}
+<div class="empty"><strong>표시할 지출이 없어요.</strong><a class="primary" href="{{ url_for('chat') }}">첫 지출 기록하기</a></div>
+{% endif %}

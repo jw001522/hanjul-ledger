@@ -1,0 +1,49 @@
+<section class="stats" aria-label="지출 요약">
+  <article class="stat featured">
+    <div class="stat-label">{{ month_label }} 총 지출</div>
+    <div class="stat-value">{{ total|won }}</div>
+    <div class="stat-foot">{{ count }}건 기록{% if prior %} <span class="stat-dot"></span> {% if prior == total %}지난달과 같아요{% else %}지난달보다 {{ (total-prior)|abs|won }} {{ '증가' if total > prior else '감소' }}{% endif %}{% endif %}</div>
+  </article>
+  <article class="stat">
+    <div class="stat-label">남은 월 예산</div>
+    <div class="stat-value">{{ (budget-total)|won if budget else '미설정' }}</div>
+    {% if budget %}
+    <div class="budget-track" role="progressbar" aria-label="예산 사용 비율" aria-valuenow="{{ budget_percent }}"><i style="width:{{ budget_percent }}%"></i></div>
+    <div class="stat-foot">설정 예산 {{ budget|won }}</div>
+    {% else %}<div class="stat-foot">아래에서 월 예산을 설정할 수 있어요.</div>{% endif %}
+  </article>
+  <article class="stat">
+    <div class="stat-label">오늘 쓴 금액</div>
+    <div class="stat-value">{{ today_total|won }}</div>
+    <div class="stat-foot">오늘 기록한 지출 합계</div>
+  </article>
+</section>
+<div class="dashboard-grid">
+  <section class="panel category-panel">
+    <div class="panel-head"><div><h2>항목별 지출</h2><p>{{ month_label }} 지출 비중</p></div></div>
+    <div class="donut-layout">
+      <div class="ring" aria-hidden="true" {% if segments %}style="background:conic-gradient({{ segments }})"{% endif %}>
+        <div><span>가장 큰 항목</span><strong>{{ top if total else '—' }}</strong></div>
+      </div>
+      <ul class="legend">
+        {% for name, amount in breakdown %}
+        <li><span class="legend-name"><i class="category-dot" style="--category:{{ colors[name] }}"></i>{{ name }}</span><span class="legend-amount">{{ amount|won }} <small>{{ (100 * amount / total)|round|int if total else 0 }}%</small></span></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+  <section class="panel trend-panel">
+    <div class="panel-head"><div><h2>월별 지출 흐름</h2><p>{{ bars[0][0][:4] }}년 {{ bars[0][0][5:]|int }}월 ~ {{ month_label }}</p></div></div>
+    {% if bars|selectattr('1')|list %}
+    <div class="bar-chart" aria-label="월별 지출 그래프">
+      {% for key, amount in bars %}
+      <a class="bar-column {{ 'selected' if key == month }}" href="{{ url_for('dashboard', month=key) }}" aria-label="{{ key }} 지출 {{ amount|won }}"{% if key == month %} aria-current="true"{% endif %}>
+        <span class="bar-stack"><span class="bar-number">{{ '{:,}'.format(amount) }}</span><i class="bar" style="height:{{ (amount/bar_max*100)|round(2) }}%"></i></span>
+        <span class="bar-label">{{ key[5:]|int }}월</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}<div class="empty chart-empty"><strong>지출 기록을 기다리고 있어요.</strong><span>기록을 저장하면 월별 막대가 표시돼요.</span></div>{% endif %}
+  </section>
+</div>
+<section class="panel recent-panel"><div class="panel-head"><h2>최근 지출 내역</h2><a class="text-link" href="{{ url_for('records', month=month) }}">전체 내역 보기 →</a></div>{% include "_table.html" %}</section>

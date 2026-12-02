@@ -1,0 +1,351 @@
+﻿text,category,split,provenance
+김치찌개 점심,식비,train,AI-assisted synthetic example
+김치찌개 점심 결제했어요,식비,train,AI-assisted synthetic example
+비빔밥 식사,식비,train,AI-assisted synthetic example
+비빔밥 식사 결제했어요,식비,train,AI-assisted synthetic example
+삼겹살 저녁,식비,train,AI-assisted synthetic example
+삼겹살 저녁 결제했어요,식비,train,AI-assisted synthetic example
+치킨 배달,식비,train,AI-assisted synthetic example
+치킨 배달 결제했어요,식비,train,AI-assisted synthetic example
+피자 주문,식비,train,AI-assisted synthetic example
+피자 주문 결제했어요,식비,train,AI-assisted synthetic example
+편의점 도시락,식비,train,AI-assisted synthetic example
+편의점 도시락 결제했어요,식비,train,AI-assisted synthetic example
+구내식당 백반,식비,train,AI-assisted synthetic example
+구내식당 백반 결제했어요,식비,train,AI-assisted synthetic example
+김밥 한 줄,식비,train,AI-assisted synthetic example
+김밥 한 줄 결제했어요,식비,train,AI-assisted synthetic example
+햄버거 세트,식비,train,AI-assisted synthetic example
+햄버거 세트 결제했어요,식비,train,AI-assisted synthetic example
+초밥 식사,식비,train,AI-assisted synthetic example
+초밥 식사 결제했어요,식비,train,AI-assisted synthetic example
+떡볶이 저녁,식비,train,AI-assisted synthetic example
+떡볶이 저녁 결제했어요,식비,train,AI-assisted synthetic example
+쌀 구매,식비,train,AI-assisted synthetic example
+쌀 구매 결제했어요,식비,train,AI-assisted synthetic example
+계란 장보기,식비,train,AI-assisted synthetic example
+계란 장보기 결제했어요,식비,train,AI-assisted synthetic example
+돼지고기 장보기,식비,train,AI-assisted synthetic example
+돼지고기 장보기 결제했어요,식비,train,AI-assisted synthetic example
+채소 식재료,식비,train,AI-assisted synthetic example
+채소 식재료 결제했어요,식비,train,AI-assisted synthetic example
+우유 장보기,식비,train,AI-assisted synthetic example
+우유 장보기 결제했어요,식비,train,AI-assisted synthetic example
+라면 구입,식비,train,AI-assisted synthetic example
+라면 구입 결제했어요,식비,train,AI-assisted synthetic example
+냉면 점심,식비,train,AI-assisted synthetic example
+냉면 점심 결제했어요,식비,train,AI-assisted synthetic example
+짜장면 배달,식비,train,AI-assisted synthetic example
+짜장면 배달 결제했어요,식비,train,AI-assisted synthetic example
+샌드위치 식사,식비,train,AI-assisted synthetic example
+샌드위치 식사 결제했어요,식비,train,AI-assisted synthetic example
+아메리카노 커피,카페·간식,train,AI-assisted synthetic example
+아메리카노 커피 결제했어요,카페·간식,train,AI-assisted synthetic example
+카페 라떼,카페·간식,train,AI-assisted synthetic example
+카페 라떼 결제했어요,카페·간식,train,AI-assisted synthetic example
+스타벅스 음료,카페·간식,train,AI-assisted synthetic example
+스타벅스 음료 결제했어요,카페·간식,train,AI-assisted synthetic example
+메가커피,카페·간식,train,AI-assisted synthetic example
+메가커피 결제했어요,카페·간식,train,AI-assisted synthetic example
+컴포즈커피,카페·간식,train,AI-assisted synthetic example
+컴포즈커피 결제했어요,카페·간식,train,AI-assisted synthetic example
+이디야 커피,카페·간식,train,AI-assisted synthetic example
+이디야 커피 결제했어요,카페·간식,train,AI-assisted synthetic example
+카페모카,카페·간식,train,AI-assisted synthetic example
+카페모카 결제했어요,카페·간식,train,AI-assisted synthetic example
+콜드브루,카페·간식,train,AI-assisted synthetic example
+콜드브루 결제했어요,카페·간식,train,AI-assisted synthetic example
+버블티 한 잔,카페·간식,train,AI-assisted synthetic example
+버블티 한 잔 결제했어요,카페·간식,train,AI-assisted synthetic example
+밀크티 음료,카페·간식,train,AI-assisted synthetic example
+밀크티 음료 결제했어요,카페·간식,train,AI-assisted synthetic example
+딸기 스무디,카페·간식,train,AI-assisted synthetic example
+딸기 스무디 결제했어요,카페·간식,train,AI-assisted synthetic example
+주스 한 잔,카페·간식,train,AI-assisted synthetic example
+주스 한 잔 결제했어요,카페·간식,train,AI-assisted synthetic example
+편의점 과자,카페·간식,train,AI-assisted synthetic example
+편의점 과자 결제했어요,카페·간식,train,AI-assisted synthetic example
+감자칩 간식,카페·간식,train,AI-assisted synthetic example
+감자칩 간식 결제했어요,카페·간식,train,AI-assisted synthetic example
+초콜릿 간식,카페·간식,train,AI-assisted synthetic example
+초콜릿 간식 결제했어요,카페·간식,train,AI-assisted synthetic example
+젤리 구매,카페·간식,train,AI-assisted synthetic example
+젤리 구매 결제했어요,카페·간식,train,AI-assisted synthetic example
+아이스크림,카페·간식,train,AI-assisted synthetic example
+아이스크림 결제했어요,카페·간식,train,AI-assisted synthetic example
+케이크 디저트,카페·간식,train,AI-assisted synthetic example
+케이크 디저트 결제했어요,카페·간식,train,AI-assisted synthetic example
+도넛 간식,카페·간식,train,AI-assisted synthetic example
+도넛 간식 결제했어요,카페·간식,train,AI-assisted synthetic example
+쿠키 디저트,카페·간식,train,AI-assisted synthetic example
+쿠키 디저트 결제했어요,카페·간식,train,AI-assisted synthetic example
+버스,교통비,train,AI-assisted synthetic example
+버스 결제했어요,교통비,train,AI-assisted synthetic example
+시내버스 요금,교통비,train,AI-assisted synthetic example
+시내버스 요금 결제했어요,교통비,train,AI-assisted synthetic example
+지하철,교통비,train,AI-assisted synthetic example
+지하철 결제했어요,교통비,train,AI-assisted synthetic example
+택시 요금,교통비,train,AI-assisted synthetic example
+택시 요금 결제했어요,교통비,train,AI-assisted synthetic example
+카카오택시,교통비,train,AI-assisted synthetic example
+카카오택시 결제했어요,교통비,train,AI-assisted synthetic example
+기차표,교통비,train,AI-assisted synthetic example
+기차표 결제했어요,교통비,train,AI-assisted synthetic example
+KTX 승차권,교통비,train,AI-assisted synthetic example
+KTX 승차권 결제했어요,교통비,train,AI-assisted synthetic example
+고속버스,교통비,train,AI-assisted synthetic example
+고속버스 결제했어요,교통비,train,AI-assisted synthetic example
+공항철도,교통비,train,AI-assisted synthetic example
+공항철도 결제했어요,교통비,train,AI-assisted synthetic example
+교통카드 충전,교통비,train,AI-assisted synthetic example
+교통카드 충전 결제했어요,교통비,train,AI-assisted synthetic example
+주유소 기름,교통비,train,AI-assisted synthetic example
+주유소 기름 결제했어요,교통비,train,AI-assisted synthetic example
+차량 주유,교통비,train,AI-assisted synthetic example
+차량 주유 결제했어요,교통비,train,AI-assisted synthetic example
+주차 요금,교통비,train,AI-assisted synthetic example
+주차 요금 결제했어요,교통비,train,AI-assisted synthetic example
+고속도로 통행료,교통비,train,AI-assisted synthetic example
+고속도로 통행료 결제했어요,교통비,train,AI-assisted synthetic example
+하이패스,교통비,train,AI-assisted synthetic example
+하이패스 결제했어요,교통비,train,AI-assisted synthetic example
+따릉이 이용,교통비,train,AI-assisted synthetic example
+따릉이 이용 결제했어요,교통비,train,AI-assisted synthetic example
+공유자전거,교통비,train,AI-assisted synthetic example
+공유자전거 결제했어요,교통비,train,AI-assisted synthetic example
+공유킥보드,교통비,train,AI-assisted synthetic example
+공유킥보드 결제했어요,교통비,train,AI-assisted synthetic example
+SRT 승차권,교통비,train,AI-assisted synthetic example
+SRT 승차권 결제했어요,교통비,train,AI-assisted synthetic example
+전철 요금,교통비,train,AI-assisted synthetic example
+전철 요금 결제했어요,교통비,train,AI-assisted synthetic example
+운동화 구매,쇼핑,train,AI-assisted synthetic example
+운동화 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+청바지 쇼핑,쇼핑,train,AI-assisted synthetic example
+청바지 쇼핑 결제했어요,쇼핑,train,AI-assisted synthetic example
+티셔츠 구입,쇼핑,train,AI-assisted synthetic example
+티셔츠 구입 결제했어요,쇼핑,train,AI-assisted synthetic example
+겨울 코트,쇼핑,train,AI-assisted synthetic example
+겨울 코트 결제했어요,쇼핑,train,AI-assisted synthetic example
+양말 구매,쇼핑,train,AI-assisted synthetic example
+양말 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+셔츠 구입,쇼핑,train,AI-assisted synthetic example
+셔츠 구입 결제했어요,쇼핑,train,AI-assisted synthetic example
+가방 구매,쇼핑,train,AI-assisted synthetic example
+가방 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+모자 쇼핑,쇼핑,train,AI-assisted synthetic example
+모자 쇼핑 결제했어요,쇼핑,train,AI-assisted synthetic example
+목도리 구매,쇼핑,train,AI-assisted synthetic example
+목도리 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+원피스 구매,쇼핑,train,AI-assisted synthetic example
+원피스 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+립스틱 화장품,쇼핑,train,AI-assisted synthetic example
+립스틱 화장품 결제했어요,쇼핑,train,AI-assisted synthetic example
+쿠션 화장품,쇼핑,train,AI-assisted synthetic example
+쿠션 화장품 결제했어요,쇼핑,train,AI-assisted synthetic example
+향수 구매,쇼핑,train,AI-assisted synthetic example
+향수 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+귀걸이 구매,쇼핑,train,AI-assisted synthetic example
+귀걸이 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+휴대폰 케이스,쇼핑,train,AI-assisted synthetic example
+휴대폰 케이스 결제했어요,쇼핑,train,AI-assisted synthetic example
+키보드 구매,쇼핑,train,AI-assisted synthetic example
+키보드 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+마우스 구입,쇼핑,train,AI-assisted synthetic example
+마우스 구입 결제했어요,쇼핑,train,AI-assisted synthetic example
+이어폰 구매,쇼핑,train,AI-assisted synthetic example
+이어폰 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+노트북 거치대,쇼핑,train,AI-assisted synthetic example
+노트북 거치대 결제했어요,쇼핑,train,AI-assisted synthetic example
+스마트워치 구매,쇼핑,train,AI-assisted synthetic example
+스마트워치 구매 결제했어요,쇼핑,train,AI-assisted synthetic example
+월세 납부,생활·고정비,train,AI-assisted synthetic example
+월세 납부 결제했어요,생활·고정비,train,AI-assisted synthetic example
+관리비,생활·고정비,train,AI-assisted synthetic example
+관리비 결제했어요,생활·고정비,train,AI-assisted synthetic example
+전기요금,생활·고정비,train,AI-assisted synthetic example
+전기요금 결제했어요,생활·고정비,train,AI-assisted synthetic example
+수도요금,생활·고정비,train,AI-assisted synthetic example
+수도요금 결제했어요,생활·고정비,train,AI-assisted synthetic example
+가스요금,생활·고정비,train,AI-assisted synthetic example
+가스요금 결제했어요,생활·고정비,train,AI-assisted synthetic example
+휴대폰 통신비,생활·고정비,train,AI-assisted synthetic example
+휴대폰 통신비 결제했어요,생활·고정비,train,AI-assisted synthetic example
+인터넷 요금,생활·고정비,train,AI-assisted synthetic example
+인터넷 요금 결제했어요,생활·고정비,train,AI-assisted synthetic example
+세탁세제 구매,생활·고정비,train,AI-assisted synthetic example
+세탁세제 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+주방세제 구매,생활·고정비,train,AI-assisted synthetic example
+주방세제 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+휴지 구매,생활·고정비,train,AI-assisted synthetic example
+휴지 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+종량제 봉투,생활·고정비,train,AI-assisted synthetic example
+종량제 봉투 결제했어요,생활·고정비,train,AI-assisted synthetic example
+청소용품,생활·고정비,train,AI-assisted synthetic example
+청소용품 결제했어요,생활·고정비,train,AI-assisted synthetic example
+샴푸 구매,생활·고정비,train,AI-assisted synthetic example
+샴푸 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+치약 구매,생활·고정비,train,AI-assisted synthetic example
+치약 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+칫솔 구매,생활·고정비,train,AI-assisted synthetic example
+칫솔 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+세탁소 비용,생활·고정비,train,AI-assisted synthetic example
+세탁소 비용 결제했어요,생활·고정비,train,AI-assisted synthetic example
+빨래방 이용,생활·고정비,train,AI-assisted synthetic example
+빨래방 이용 결제했어요,생활·고정비,train,AI-assisted synthetic example
+수건 구매,생활·고정비,train,AI-assisted synthetic example
+수건 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+건전지 구매,생활·고정비,train,AI-assisted synthetic example
+건전지 구매 결제했어요,생활·고정비,train,AI-assisted synthetic example
+욕실 청소솔,생활·고정비,train,AI-assisted synthetic example
+욕실 청소솔 결제했어요,생활·고정비,train,AI-assisted synthetic example
+영화 티켓,여가,train,AI-assisted synthetic example
+영화 티켓 결제했어요,여가,train,AI-assisted synthetic example
+영화관 관람,여가,train,AI-assisted synthetic example
+영화관 관람 결제했어요,여가,train,AI-assisted synthetic example
+넷플릭스 구독,여가,train,AI-assisted synthetic example
+넷플릭스 구독 결제했어요,여가,train,AI-assisted synthetic example
+유튜브 프리미엄,여가,train,AI-assisted synthetic example
+유튜브 프리미엄 결제했어요,여가,train,AI-assisted synthetic example
+디즈니플러스,여가,train,AI-assisted synthetic example
+디즈니플러스 결제했어요,여가,train,AI-assisted synthetic example
+게임 구매,여가,train,AI-assisted synthetic example
+게임 구매 결제했어요,여가,train,AI-assisted synthetic example
+스팀 게임,여가,train,AI-assisted synthetic example
+스팀 게임 결제했어요,여가,train,AI-assisted synthetic example
+PC방 이용,여가,train,AI-assisted synthetic example
+PC방 이용 결제했어요,여가,train,AI-assisted synthetic example
+노래방,여가,train,AI-assisted synthetic example
+노래방 결제했어요,여가,train,AI-assisted synthetic example
+볼링장,여가,train,AI-assisted synthetic example
+볼링장 결제했어요,여가,train,AI-assisted synthetic example
+보드게임 카페,여가,train,AI-assisted synthetic example
+보드게임 카페 결제했어요,여가,train,AI-assisted synthetic example
+전시회 입장권,여가,train,AI-assisted synthetic example
+전시회 입장권 결제했어요,여가,train,AI-assisted synthetic example
+미술관 관람,여가,train,AI-assisted synthetic example
+미술관 관람 결제했어요,여가,train,AI-assisted synthetic example
+콘서트 티켓,여가,train,AI-assisted synthetic example
+콘서트 티켓 결제했어요,여가,train,AI-assisted synthetic example
+뮤지컬 관람,여가,train,AI-assisted synthetic example
+뮤지컬 관람 결제했어요,여가,train,AI-assisted synthetic example
+놀이공원,여가,train,AI-assisted synthetic example
+놀이공원 결제했어요,여가,train,AI-assisted synthetic example
+만화카페,여가,train,AI-assisted synthetic example
+만화카페 결제했어요,여가,train,AI-assisted synthetic example
+방탈출,여가,train,AI-assisted synthetic example
+방탈출 결제했어요,여가,train,AI-assisted synthetic example
+스포츠 경기 관람,여가,train,AI-assisted synthetic example
+스포츠 경기 관람 결제했어요,여가,train,AI-assisted synthetic example
+공연 예매,여가,train,AI-assisted synthetic example
+공연 예매 결제했어요,여가,train,AI-assisted synthetic example
+병원 진료,건강,train,AI-assisted synthetic example
+병원 진료 결제했어요,건강,train,AI-assisted synthetic example
+치과 진료,건강,train,AI-assisted synthetic example
+치과 진료 결제했어요,건강,train,AI-assisted synthetic example
+안과 진료,건강,train,AI-assisted synthetic example
+안과 진료 결제했어요,건강,train,AI-assisted synthetic example
+피부과 진료,건강,train,AI-assisted synthetic example
+피부과 진료 결제했어요,건강,train,AI-assisted synthetic example
+약국 약 구매,건강,train,AI-assisted synthetic example
+약국 약 구매 결제했어요,건강,train,AI-assisted synthetic example
+감기약,건강,train,AI-assisted synthetic example
+감기약 결제했어요,건강,train,AI-assisted synthetic example
+처방약,건강,train,AI-assisted synthetic example
+처방약 결제했어요,건강,train,AI-assisted synthetic example
+건강검진,건강,train,AI-assisted synthetic example
+건강검진 결제했어요,건강,train,AI-assisted synthetic example
+물리치료,건강,train,AI-assisted synthetic example
+물리치료 결제했어요,건강,train,AI-assisted synthetic example
+예방접종,건강,train,AI-assisted synthetic example
+예방접종 결제했어요,건강,train,AI-assisted synthetic example
+헬스장 등록,건강,train,AI-assisted synthetic example
+헬스장 등록 결제했어요,건강,train,AI-assisted synthetic example
+필라테스 수강,건강,train,AI-assisted synthetic example
+필라테스 수강 결제했어요,건강,train,AI-assisted synthetic example
+요가 수강,건강,train,AI-assisted synthetic example
+요가 수강 결제했어요,건강,train,AI-assisted synthetic example
+수영 강습,건강,train,AI-assisted synthetic example
+수영 강습 결제했어요,건강,train,AI-assisted synthetic example
+운동 PT,건강,train,AI-assisted synthetic example
+운동 PT 결제했어요,건강,train,AI-assisted synthetic example
+영양제 구매,건강,train,AI-assisted synthetic example
+영양제 구매 결제했어요,건강,train,AI-assisted synthetic example
+비타민 구매,건강,train,AI-assisted synthetic example
+비타민 구매 결제했어요,건강,train,AI-assisted synthetic example
+마스크 구매,건강,train,AI-assisted synthetic example
+마스크 구매 결제했어요,건강,train,AI-assisted synthetic example
+밴드 구입,건강,train,AI-assisted synthetic example
+밴드 구입 결제했어요,건강,train,AI-assisted synthetic example
+소독약 구매,건강,train,AI-assisted synthetic example
+소독약 구매 결제했어요,건강,train,AI-assisted synthetic example
+오늘 점심 김치찌개 먹음,식비,test,AI-assisted synthetic example
+저녁에 치킨 배달시킴,식비,test,AI-assisted synthetic example
+아침 김밥 사 먹음,식비,test,AI-assisted synthetic example
+학교 식당에서 백반 식사,식비,test,AI-assisted synthetic example
+편의점 도시락으로 점심 해결,식비,test,AI-assisted synthetic example
+마트에서 계란 장봤다,식비,test,AI-assisted synthetic example
+저녁 삼겹살 먹었다,식비,test,AI-assisted synthetic example
+짜장면 주문해서 먹음,식비,test,AI-assisted synthetic example
+장보기 쌀 구입,식비,test,AI-assisted synthetic example
+햄버거로 점심,식비,test,AI-assisted synthetic example
+출근길 아메리카노 한 잔,카페·간식,test,AI-assisted synthetic example
+점심 먹고 카페라떼,카페·간식,test,AI-assisted synthetic example
+스타벅스에서 음료 주문,카페·간식,test,AI-assisted synthetic example
+편의점에서 초콜릿 간식,카페·간식,test,AI-assisted synthetic example
+도넛 사 먹었다,카페·간식,test,AI-assisted synthetic example
+카페에서 밀크티 마심,카페·간식,test,AI-assisted synthetic example
+디저트로 케이크 먹음,카페·간식,test,AI-assisted synthetic example
+아이스크림 사 먹음,카페·간식,test,AI-assisted synthetic example
+메가커피에서 커피,카페·간식,test,AI-assisted synthetic example
+영화 보면서 감자칩 간식,카페·간식,test,AI-assisted synthetic example
+학교 가는 버스 탔다,교통비,test,AI-assisted synthetic example
+퇴근 지하철 이용,교통비,test,AI-assisted synthetic example
+늦어서 택시 탔음,교통비,test,AI-assisted synthetic example
+서울행 KTX 표 예매,교통비,test,AI-assisted synthetic example
+교통카드 잔액 충전,교통비,test,AI-assisted synthetic example
+주유소에서 차량 기름 넣음,교통비,test,AI-assisted synthetic example
+주차장 주차비 결제,교통비,test,AI-assisted synthetic example
+공유자전거 빌림,교통비,test,AI-assisted synthetic example
+공항철도 타고 이동,교통비,test,AI-assisted synthetic example
+고속도로 하이패스 결제,교통비,test,AI-assisted synthetic example
+새 운동화 샀다,쇼핑,test,AI-assisted synthetic example
+온라인으로 청바지 주문,쇼핑,test,AI-assisted synthetic example
+겨울용 코트 샀음,쇼핑,test,AI-assisted synthetic example
+휴대폰 케이스 바꿈,쇼핑,test,AI-assisted synthetic example
+립스틱 화장품 구매함,쇼핑,test,AI-assisted synthetic example
+노트북용 키보드 주문,쇼핑,test,AI-assisted synthetic example
+출근용 가방 샀다,쇼핑,test,AI-assisted synthetic example
+향수 하나 구입,쇼핑,test,AI-assisted synthetic example
+새 이어폰 주문함,쇼핑,test,AI-assisted synthetic example
+생일 선물로 귀걸이 구매,쇼핑,test,AI-assisted synthetic example
+이번 달 월세 냈음,생활·고정비,test,AI-assisted synthetic example
+아파트 관리비 납부,생활·고정비,test,AI-assisted synthetic example
+휴대폰 통신비 자동납부,생활·고정비,test,AI-assisted synthetic example
+화장실 청소용품 구매,생활·고정비,test,AI-assisted synthetic example
+다 쓴 샴푸 새로 구입,생활·고정비,test,AI-assisted synthetic example
+세탁소에 옷 맡김,생활·고정비,test,AI-assisted synthetic example
+집 인터넷 요금 납부,생활·고정비,test,AI-assisted synthetic example
+겨울 가스요금 냈다,생활·고정비,test,AI-assisted synthetic example
+마트에서 주방세제 구매,생활·고정비,test,AI-assisted synthetic example
+생활용품으로 치약 구입,생활·고정비,test,AI-assisted synthetic example
+주말 영화관에서 영화 봄,여가,test,AI-assisted synthetic example
+넷플릭스 월 구독료,여가,test,AI-assisted synthetic example
+친구랑 볼링장 다녀옴,여가,test,AI-assisted synthetic example
+전시회 입장권 샀음,여가,test,AI-assisted synthetic example
+스팀에서 게임 하나 샀다,여가,test,AI-assisted synthetic example
+노래방에서 놀았다,여가,test,AI-assisted synthetic example
+유튜브 프리미엄 정기결제,여가,test,AI-assisted synthetic example
+뮤지컬 공연 예매함,여가,test,AI-assisted synthetic example
+놀이공원 다녀옴,여가,test,AI-assisted synthetic example
+친구들과 방탈출 게임,여가,test,AI-assisted synthetic example
+감기 때문에 병원 진료,건강,test,AI-assisted synthetic example
+약국에서 감기약 삼,건강,test,AI-assisted synthetic example
+치과에서 치료받음,건강,test,AI-assisted synthetic example
+이번 달 헬스장 등록비,건강,test,AI-assisted synthetic example
+수영 강습 등록,건강,test,AI-assisted synthetic example
+영양제 비타민 주문,건강,test,AI-assisted synthetic example
+무릎 물리치료 받음,건강,test,AI-assisted synthetic example
+독감 예방접종 맞음,건강,test,AI-assisted synthetic example
+안과 진료비 결제,건강,test,AI-assisted synthetic example
+필라테스 수업 등록,건강,test,AI-assisted synthetic example

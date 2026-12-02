@@ -1,0 +1,156 @@
+{
+  "train_count": 280,
+  "test_count": 70,
+  "category_count": 7,
+  "feature_count": 1261,
+  "data_origin": "AI-assisted synthetic Korean examples, not real user transactions",
+  "split_note": "Predefined different sentences; shared merchants and vocabulary remain. Not an estimate of real-world performance.",
+  "model": "CountVectorizer(char ngram 1-3) + MultinomialNB(alpha=1)",
+  "accuracy": 0.9714285714285714,
+  "macro_f1": 0.9714285714285714,
+  "word_baseline_accuracy": 0.8857142857142857,
+  "majority_baseline_accuracy": 0.14285714285714285,
+  "categories": [
+    "식비",
+    "카페·간식",
+    "교통비",
+    "쇼핑",
+    "생활·고정비",
+    "여가",
+    "건강"
+  ],
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      9,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      9,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "classification_report": {
+    "건강": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "교통비": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "생활·고정비": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    },
+    "쇼핑": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    },
+    "식비": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "여가": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "카페·간식": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 0.9714285714285714,
+    "macro avg": {
+      "precision": 0.9714285714285714,
+      "recall": 0.9714285714285714,
+      "f1-score": 0.9714285714285714,
+      "support": 70.0
+    },
+    "weighted avg": {
+      "precision": 0.9714285714285714,
+      "recall": 0.9714285714285714,
+      "f1-score": 0.9714285714285714,
+      "support": 70.0
+    }
+  },
+  "errors": [
+    {
+      "text": "출근용 가방 샀다",
+      "expected": "쇼핑",
+      "predicted": "생활·고정비"
+    },
+    {
+      "text": "다 쓴 샴푸 새로 구입",
+      "expected": "생활·고정비",
+      "predicted": "쇼핑"
+    }
+  ]
+}
